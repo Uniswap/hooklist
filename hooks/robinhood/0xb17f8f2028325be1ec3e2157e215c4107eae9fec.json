@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xb17f8f2028325be1ec3e2157e215c4107eae9fec",
+    "chain": "robinhood",
+    "chainId": 4663,
+    "name": "YieldHook",
+    "description": "Fee-on-top tax hook for the single ETH/YIELD pool of Yield Fields. The buy tax starts at 90% at launch and decays to the buy base (at most 5%) over 6 hours. The sell tax is a base (at most 5%) plus a surge from recent net selling, capped at 20%. Taxes are paid in ETH to project addresses read from a registry. Swaps revert before the registry launch time, and exact-output sells revert.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": false,
+    "afterInitialize": true,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": true,
+    "beforeRemoveLiquidity": true,
+    "afterRemoveLiquidity": true,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": true,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "temporal"
+  }
+}
