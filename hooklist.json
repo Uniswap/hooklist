@@ -3571,6 +3571,41 @@
   },
   {
     "hook": {
+      "address": "0x772d41ff3325b5457be90cd79f0dd5c56be12888",
+      "chain": "arbitrum",
+      "chainId": 42161,
+      "name": "WOOFiAggregator v1.0",
+      "description": "Aggregator hook that fills Uniswap v4 swaps through the WOOFiGateway into WOOFi's WooPPV2 oracle-priced market maker, returning a BeforeSwapDelta so the v4 pool itself holds no liquidity. Liquidity provision on the v4 pool is disabled, the hook is immutable and ownerless, and a protocol fee capped by a constant is taken on each swap. The gateway owner can pause it, allowlist tokens and cap swap size; the quote reverts in the same cases as the swap. WooPPV2 is an upgradeable proxy.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": false,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0x791141e4dcb305f7942eb153b2a82a450f37e8a8",
       "chain": "arbitrum",
       "chainId": 42161,
@@ -9272,6 +9307,41 @@
       "requiresCustomSwapData": false,
       "vanillaSwap": false,
       "swapAccess": "governance"
+    }
+  },
+  {
+    "hook": {
+      "address": "0x77ce1bcb2bcca5fb6677fcd9deb68a7b64c72888",
+      "chain": "avalanche",
+      "chainId": 43114,
+      "name": "WOOFiAggregator v1.0",
+      "description": "Aggregator hook that fills Uniswap v4 swaps through the WOOFiGateway into WOOFi's WooPPV2 oracle-priced market maker, returning a BeforeSwapDelta so the v4 pool itself holds no liquidity. Liquidity provision on the v4 pool is disabled, the hook is immutable and ownerless, and a protocol fee capped by a constant is taken on each swap. The gateway owner can pause it, allowlist tokens and cap swap size; the quote reverts in the same cases as the swap. WooPPV2 is an upgradeable proxy.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": false,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
     }
   },
   {
@@ -30659,6 +30729,41 @@
   },
   {
     "hook": {
+      "address": "0x75340154bf95f1c9f7c57cf71aad9e8d42002888",
+      "chain": "base",
+      "chainId": 8453,
+      "name": "WooPPV2Aggregator v1.0",
+      "description": "Aggregator hook that fills Uniswap v4 swaps directly from WOOFi's WooPPV2 oracle-priced market maker, returning a BeforeSwapDelta so the v4 pool itself holds no liquidity. Liquidity provision on the v4 pool is disabled, the hook is immutable and ownerless, and a protocol fee capped by a constant is taken on each swap. Swaps revert when WooPPV2 reserves cannot cover them. WooPPV2 is an upgradeable proxy.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": false,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0x755438ffabc210b14e69d0b082264df09d4de888",
       "chain": "base",
       "chainId": 8453,
@@ -49699,6 +49804,41 @@
   },
   {
     "hook": {
+      "address": "0xeb9b1163b1eb51b00f53a6b2133430bd42832888",
+      "chain": "base",
+      "chainId": 8453,
+      "name": "AerodromeClassicAggregator v1.2",
+      "description": "Aggregator hook that fills Uniswap v4 swaps from Aerodrome Classic volatile pools, returning a BeforeSwapDelta so the v4 pool itself holds no liquidity. Liquidity provision on the v4 pool is disabled, the hook is immutable and ownerless, and a protocol fee capped by a constant is taken on each swap.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": false,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0xebb4f20fc425f3e252713bdab8c9746b9e672080",
       "chain": "base",
       "chainId": 8453,
@@ -57846,6 +57986,41 @@
     },
     "properties": {
       "dynamicFee": true,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
+      "address": "0x774791c6557d3ce1fcddc8f29d8a8f5f945c2888",
+      "chain": "bnb",
+      "chainId": 56,
+      "name": "WOOFiAggregator v1.0",
+      "description": "Aggregator hook that fills Uniswap v4 swaps through the WOOFiGateway into WOOFi's WooPPV2 oracle-priced market maker, returning a BeforeSwapDelta so the v4 pool itself holds no liquidity. Liquidity provision on the v4 pool is disabled, the hook is immutable and ownerless, and a protocol fee capped by a constant is taken on each swap. The gateway owner can pause it, allowlist tokens and cap swap size; the quote reverts in the same cases as the swap. WooPPV2 is an upgradeable proxy.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": false,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
       "upgradeable": false,
       "requiresCustomSwapData": false,
       "vanillaSwap": false,
@@ -107855,6 +108030,41 @@
       "beforeDonate": false,
       "afterDonate": false,
       "beforeSwapReturnsDelta": false,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
+      "address": "0x0cb1c425aba82507adb89c067e7646c52fa02888",
+      "chain": "optimism",
+      "chainId": 10,
+      "name": "WooPPV2Aggregator v1.0",
+      "description": "Aggregator hook that fills Uniswap v4 swaps directly from WOOFi's WooPPV2 oracle-priced market maker, returning a BeforeSwapDelta so the v4 pool itself holds no liquidity. Liquidity provision on the v4 pool is disabled, the hook is immutable and ownerless, and a protocol fee capped by a constant is taken on each swap. Swaps revert when WooPPV2 reserves cannot cover them. WooPPV2 is an upgradeable proxy.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": false,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
       "afterSwapReturnsDelta": false,
       "afterAddLiquidityReturnsDelta": false,
       "afterRemoveLiquidityReturnsDelta": false
