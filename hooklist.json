@@ -69439,6 +69439,41 @@
   },
   {
     "hook": {
+      "address": "0x22fc32f6abf32ec820207dd6751a9334cee320cc",
+      "chain": "ethereum",
+      "chainId": 1,
+      "name": "PrimeHash",
+      "description": "Fee hook for the ETH/PRIME pool that takes a constant 3% fee in ETH on every swap, fixed in the bytecode with no owner, and records activity with the project's MiningEngine contract. Includes a partial-fill guard.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": false,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0x236f4cd6b3a7ff44e50fc3894e0bf165fcde68c4",
       "chain": "ethereum",
       "chainId": 1,
@@ -132124,6 +132159,41 @@
   },
   {
     "hook": {
+      "address": "0x68a61d62372327f67d09c4877b10306c93e1a0cc",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "Callpad",
+      "description": "Launchpad fee hook for USDG/token pools that takes a constant 1% fee on the USD leg of every swap, fixed in the bytecode with no owner or setter. The swap itself runs through the pool's own liquidity, and hookData and sender are unused.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": false,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0x68d427af07c774115896e1ab1934e8434d1b6a00",
       "chain": "robinhood",
       "chainId": 4663,
@@ -133971,6 +134041,41 @@
     },
     "properties": {
       "dynamicFee": true,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
+      "address": "0x72a21ba458e1a1b191ac0c4e8eeebe1ea600a2cc",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "Liquidmint",
+      "description": "Launchpad fee hook for ETH/token pools with an anti-snipe launch tax: the fee starts at 99% when each pool is initialized and decays to 1% over 30 seconds, then stays at 1%. All three values are immutable and there is no owner. Exact-input buys have a partial-fill guard.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": false,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": true,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
       "upgradeable": false,
       "requiresCustomSwapData": false,
       "vanillaSwap": false,
@@ -144899,6 +145004,41 @@
   },
   {
     "hook": {
+      "address": "0xb17f8f2028325be1ec3e2157e215c4107eae9fec",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "YieldHook",
+      "description": "Fee-on-top tax hook for the single ETH/YIELD pool of Yield Fields. The buy tax starts at 90% at launch and decays to the buy base (at most 5%) over 6 hours. The sell tax is a base (at most 5%) plus a surge from recent net selling, capped at 20%. Taxes are paid in ETH to project addresses read from a registry. Swaps revert before the registry launch time, and exact-output sells revert.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": false,
+      "afterInitialize": true,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": true,
+      "beforeRemoveLiquidity": true,
+      "afterRemoveLiquidity": true,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": true,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "temporal"
+    }
+  },
+  {
+    "hook": {
       "address": "0xb18dd2d482edd4cc4a095484508337dc4754e8ec",
       "chain": "robinhood",
       "chainId": 4663,
@@ -145210,6 +145350,41 @@
       "requiresCustomSwapData": false,
       "vanillaSwap": false,
       "swapAccess": "temporal"
+    }
+  },
+  {
+    "hook": {
+      "address": "0xb496109611aafb4f4b3792fff19f7bc80e5d65cc",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "PonsV2MemeHook gen3",
+      "description": "Singleton Uniswap v4 hook for Pons gen3 meme launch pools. Takes a fee on top of each swap (hook fee plus per-pool creator tax, frozen at registration and capped at 20% in total) via delta return, and applies an anti-snipe buy tax (up to 99%, decaying to zero within 3 seconds) that the factory can arm only once per pool, at launch. Pool initialization is restricted to the factory.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": false,
+      "afterAddLiquidity": true,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": true,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
     }
   },
   {
