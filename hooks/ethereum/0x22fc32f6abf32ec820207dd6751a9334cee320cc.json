@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x22fc32f6abf32ec820207dd6751a9334cee320cc",
+    "chain": "ethereum",
+    "chainId": 1,
+    "name": "PrimeHash",
+    "description": "Fee hook for the ETH/PRIME pool that takes a constant 3% fee in ETH on every swap, fixed in the bytecode with no owner, and records activity with the project's MiningEngine contract. Includes a partial-fill guard.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": false,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
