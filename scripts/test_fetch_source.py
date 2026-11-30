@@ -422,6 +422,20 @@ def test_fallback_verified_even_when_chain_explorer_is_down(tmp_path, monkeypatc
     assert meta["verifiedOn"] == "sourcify"
 
 
+def test_etherscan_fallback_error_string_is_no_verdict(tmp_path, monkeypatch):
+    etherscan_error = {"status": "0", "message": "NOTOK", "result": "Missing or unsupported chainid parameter"}
+    exit_code, urls, meta = _run_main(
+        tmp_path,
+        monkeypatch,
+        "robinhood",
+        [("200", BLOCKSCOUT_UNVERIFIED), ("404", {"error": "not found"}), ("200", etherscan_error)],
+    )
+    assert exit_code == 1
+    assert len(urls) == 3
+    assert meta["verified"] is False
+    assert "verifiedOn" not in meta
+
+
 def test_chain_explorer_down_and_no_fallback_verified_is_transient(tmp_path, monkeypatch):
     replies = [("503", {})] * 5 + [("404", {"error": "not found"}), ("200", ETHERSCAN_UNVERIFIED)]
     exit_code, urls, meta = _run_main(tmp_path, monkeypatch, "robinhood", replies)

@@ -101,7 +101,9 @@ def fetch_and_parse(response_path: str, outdir: str = ".sources", explorer_type:
 # Explorers tried, in order, after the chain's own explorer reports the source as
 # unverified. A hook verified on any of them has public source that matches the
 # deployed bytecode, so the review can read it. Etherscan v2 is skipped without an
-# API key, and on chains it does not index it answers "not verified".
+# API key. When it cannot answer (a chain it does not index, a rate limit, a bad key)
+# it replies with an error string instead of a verdict, which fetch_meta treats as
+# no verdict from that explorer.
 FALLBACK_EXPLORERS = [
     ("sourcify", "https://sourcify.dev/server"),
     ("etherscan", "https://api.etherscan.io/v2/api?chainid={chain_id}"),
@@ -145,9 +147,10 @@ def explorer_candidates(chain_info: dict, api_key: str) -> list:
 
 
 def fetch_meta(explorer_type: str, explorer_url: str, chain_id: int, address: str,
-               api_key: str, outdir: str, response_file: str):
+               api_key: str, outdir: str, response_file: str, fallback: bool = False):
     """Fetch and parse one explorer's answer. Returns (http_code, meta); meta is None
-    when the explorer failed transiently, so no verdict can be read from it."""
+    when no verdict can be read from the explorer: it failed transiently, or it is a
+    fallback explorer whose reply does not parse (an error string in place of a result)."""
     url = build_source_url(explorer_type, explorer_url, chain_id, address, api_key)
     http_code = fetch_with_retry(url, response_file)
     if http_code == "000" or http_code in TRANSIENT_HTTP_CODES:
@@ -156,7 +159,13 @@ def fetch_meta(explorer_type: str, explorer_url: str, chain_id: int, address: st
     if explorer_type == "sourcify" and http_code == "404":
         with open(response_file, "w") as f:
             json.dump({"error": "not found"}, f)
-    return http_code, fetch_and_parse(response_file, outdir, explorer_type)
+    if not fallback:
+        return http_code, fetch_and_parse(response_file, outdir, explorer_type)
+    try:
+        return http_code, fetch_and_parse(response_file, outdir, explorer_type)
+    except (KeyError, IndexError, TypeError, ValueError) as e:
+        print(f"Fallback explorer {explorer_type} gave no readable verdict ({type(e).__name__}).", file=sys.stderr)
+        return http_code, None
 
 
 def main():
@@ -191,7 +200,8 @@ def main():
     verified_on = None
     for index, (explorer_type, explorer_url) in enumerate(explorer_candidates(chain_info, api_key)):
         http_code, candidate_meta = fetch_meta(
-            explorer_type, explorer_url, chain_id, address, api_key, outdir, response_file
+            explorer_type, explorer_url, chain_id, address, api_key, outdir, response_file,
+            fallback=index > 0,
         )
         if candidate_meta is None:
             transient_codes.append(f"{explorer_type}: HTTP {http_code}")
