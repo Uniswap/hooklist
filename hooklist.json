@@ -16101,6 +16101,41 @@
   },
   {
     "hook": {
+      "address": "0x1c00593150c313197ba40bdadc89be9201a0baec",
+      "chain": "base",
+      "chainId": 8453,
+      "name": "ZbaseHook",
+      "description": "Single-pool hook for zBase/USDC on Uniswap v4 that charges a 2% fee on all swaps and an additional 5% sell tax in USDC. Fees are distributed to configured splitters, and the sell tax is recycled as permanently locked bid-side liquidity. Pool initialization is restricted to an LBP Strategy, and all liquidity positions are irremovable.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": true,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": true,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": true,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "governance"
+    }
+  },
+  {
+    "hook": {
       "address": "0x1c0c00db76140b4e7deb997ccf1246d8d6b80440",
       "chain": "base",
       "chainId": 8453,
@@ -128322,6 +128357,41 @@
       "beforeInitialize": true,
       "afterInitialize": false,
       "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
+      "address": "0x561f40c103c0951902b89cd7408abf2d98ccc0cc",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "SigilloFeeHook",
+      "description": "Charges a percentage fee (owner-settable, capped at 5%) on the ETH side of every swap by taking ETH via beforeSwap/afterSwap return deltas. Fees accumulate in the contract and are distributed to three configurable recipient wallets via a separate distribute() call.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": false,
+      "afterInitialize": false,
+      "beforeAddLiquidity": false,
       "afterAddLiquidity": false,
       "beforeRemoveLiquidity": false,
       "afterRemoveLiquidity": false,
