@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x75f2f994edee422bb1a4ae96d97ba9488d9728c0",
+    "chain": "robinhood",
+    "chainId": 4663,
+    "name": "RoutingDynamicFeeHook",
+    "description": "Dynamic LP fee hook that computes fees from a base rate, a volatility surcharge derived from on-chain price observations, and time-window event surcharges, capped at a per-pool limit set by the owner (max 1%). Liquidity provisioning is restricted to an owner-managed allowlist.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": false,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": true,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
