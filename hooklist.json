@@ -145529,6 +145529,41 @@
   },
   {
     "hook": {
+      "address": "0xb5babc5609de876d56662d066a0b5f63ef90a8cc",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "HedgeFunV2Hook",
+      "description": "Taxes every swap in the pool's stock token: exact-input buys via `beforeSwap` (partial fills that would be overcharged are refused); all other swaps via `afterSwap`. Collected fees accrue as ERC-6909 claims and are split among protocol, creator, and treasury by a permissionless `sweep`. Liquidity provision is restricted to the registered vault address.",
+      "deployer": "0x36437b878415EdA1a24186CF79AFffBc9ecEd298",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0xb5e3e85015aeace93bf303a6bc1882fffb3040cc",
       "chain": "robinhood",
       "chainId": 4663,
