@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xedda504582bf2ec41f6224971e02a781da552880",
+    "chain": "robinhood",
+    "chainId": 4663,
+    "name": "EddaHook",
+    "description": "Low-gas quoting hook for pools with a single liquidity provider. An updater set by the owner writes bid and ask prices into the hook's storage; beforeSwap returns the LP fee that makes the price after fee equal to that quote, at least minFee, at least staleFee while the quote is stale, at most 10 %. No delta flags. Only liquidity managers can add liquidity; removals are not hooked. Not upgradeable",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": false,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": true,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
