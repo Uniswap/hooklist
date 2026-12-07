@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x1c00593150c313197ba40bdadc89be9201a0baec",
+    "chain": "base",
+    "chainId": 8453,
+    "name": "ZbaseHook",
+    "description": "Single-pool hook for zBase/USDC on Uniswap v4 that charges a 2% fee on all swaps and an additional 5% sell tax in USDC. Fees are distributed to configured splitters, and the sell tax is recycled as permanently locked bid-side liquidity. Pool initialization is restricted to an LBP Strategy, and all liquidity positions are irremovable.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": true,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": true,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": true,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "governance"
+  }
+}
