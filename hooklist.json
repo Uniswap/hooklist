@@ -85434,6 +85434,41 @@
   },
   {
     "hook": {
+      "address": "0x85f7a7b290057720fc7a9196f0795d483af840cc",
+      "chain": "ethereum",
+      "chainId": 1,
+      "name": "QATSwapHook",
+      "description": "Collects a fixed ~5% fee on the QAT side of every swap in an ETH/QAT pool, routing the fee to an immutable wallet address set at deployment; has no owner or admin functions.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": false,
+      "afterInitialize": false,
+      "beforeAddLiquidity": false,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0x86817f6d05e0991beb04686a26963a38461b70c0",
       "chain": "ethereum",
       "chainId": 1,
@@ -96044,6 +96079,41 @@
       "chainId": 1,
       "name": "EigenGameHook",
       "description": "Burns a fixed percentage of the pool token (currency1) on every swap via beforeSwap and afterSwap return deltas. For token-specified swaps the fee is taken in beforeSwap; for token-as-unspecified-output swaps it is taken in afterSwap. The burn rate (burnFeeBps) is immutable and set at deployment. Liquidity is managed exclusively by a single authorized address.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": false,
+      "afterInitialize": false,
+      "beforeAddLiquidity": false,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
+      "address": "0xc56914d2af31531da162606861be58dadbb400cc",
+      "chain": "ethereum",
+      "chainId": 1,
+      "name": "SigilloFeeHook",
+      "description": "Charges an ETH-denominated fee (up to 5% max, owner-settable) on every swap in pools where ETH is currency0, splitting the fee across beforeSwap and afterSwap via return deltas. Collected fees accrue in the contract and are distributed to three configurable recipient wallets via a separate `distribute()` call.",
       "deployer": "",
       "verifiedSource": true,
       "auditUrl": ""
@@ -134714,6 +134784,41 @@
   },
   {
     "hook": {
+      "address": "0x75f2f994edee422bb1a4ae96d97ba9488d9728c0",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "RoutingDynamicFeeHook",
+      "description": "Dynamic LP fee hook that computes fees from a base rate, a volatility surcharge derived from on-chain price observations, and time-window event surcharges, capped at a per-pool limit set by the owner (max 1%). Liquidity provisioning is restricted to an owner-managed allowlist.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": false,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": true,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0x75f8a1247568282887e2ab2cee3feb00bd3e6ac0",
       "chain": "robinhood",
       "chainId": 4663,
@@ -153365,6 +153470,41 @@
       "requiresCustomSwapData": false,
       "vanillaSwap": true,
       "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
+      "address": "0xe45a2cb0b9dbbbca5b883f8017d1ddfffded68cc",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "PoolFeeHookCreatorAdd",
+      "description": "Graduated CreaFUN token fee hook that takes a fixed percentage (capped at 3%) of the gross quote amount on every swap, split between the pool creator and the platform wallet. Extends PoolFeeHook to allow the pool creator to add full-range liquidity after graduation; all other liquidity adds are locked, and sells are blocked for 5 seconds post-launch.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "temporal"
     }
   },
   {
