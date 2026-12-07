@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xe45a2cb0b9dbbbca5b883f8017d1ddfffded68cc",
+    "chain": "robinhood",
+    "chainId": 4663,
+    "name": "PoolFeeHookCreatorAdd",
+    "description": "Graduated CreaFUN token fee hook that takes a fixed percentage (capped at 3%) of the gross quote amount on every swap, split between the pool creator and the platform wallet. Extends PoolFeeHook to allow the pool creator to add full-range liquidity after graduation; all other liquidity adds are locked, and sells are blocked for 5 seconds post-launch.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "temporal"
+  }
+}
