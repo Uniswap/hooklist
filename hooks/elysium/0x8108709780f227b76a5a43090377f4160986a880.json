@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x8108709780f227b76a5a43090377f4160986a880",
+    "chain": "elysium",
+    "chainId": 99901,
+    "name": "KurotoSnipeHook",
+    "description": "Kuroto launchpad hook for native HYPE/token launch pools. Only the Kuroto launcher can initialize pools and only the KurotoLocker can add liquidity, so launch liquidity stays locked. Sets the LP fee on every swap: 99% in the pool's first second, halving each second to a flat 1% from second 7 (anti-snipe); the launch's own buys pay 1%. No owner, not upgradeable, holds no funds.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": false,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": true,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
