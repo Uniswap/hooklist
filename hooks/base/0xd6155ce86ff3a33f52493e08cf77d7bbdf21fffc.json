@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xd6155ce86ff3a33f52493e08cf77d7bbdf21fffc",
+    "chain": "base",
+    "chainId": 8453,
+    "name": "GenesisHookV5",
+    "description": "A dynamic-fee hook that computes per-swap fees based on estimated pool depth and toxic flow, reserving operator fees and surcharges via BeforeSwapDelta. Supports only exact-input swaps and distributes realized value across trader, LP, protocol, and keeper allocations via an on-chain rewards system.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": true,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": true,
+    "beforeRemoveLiquidity": true,
+    "afterRemoveLiquidity": true,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": true,
+    "afterDonate": true,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": true,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "governance"
+  }
+}
