@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x1a5c55752db5a33bd8d90a90a782c56d76bd2aec",
+    "chain": "ethereum",
+    "chainId": 1,
+    "name": "QuanthereumHook",
+    "description": "Hook of one Uniswap v4 pool, native ETH / QTH, LP fee 0. A fixed 3% tax on every swap via return deltas, half in ETH and half in QTH: 1% to the team in ETH, 1% added to the pool's locked liquidity (max 1% of active liquidity per 5 min), 1% reflected to QTH holders. Exact-in and exact-out; partial fills revert. The hook owns all liquidity: initialize, outside add/remove liquidity and donate revert. No owner, admin, pause or upgrade.",
+    "deployer": "0x6BeB02136aB1a82c2878Aa5a770ff78563993787",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": true,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": true,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
