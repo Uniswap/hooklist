@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x32f85c83974171bbc3cba38ee88b22a220552888",
+    "chain": "bnb",
+    "chainId": 56,
+    "name": "PancakeV3FeeAggregator",
+    "description": "An aggregator hook that routes v4 swaps to a fixed set of external PancakeV3-compatible concentrated liquidity pools, taking the full swap delta in beforeSwap and charging an immutable author fee from the output side as an ERC-6909 claim.",
+    "deployer": "0x0fD13E11E0204bb31b9896f1f5919d3964ac729C",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
