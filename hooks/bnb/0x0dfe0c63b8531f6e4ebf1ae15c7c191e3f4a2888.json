@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x0dfe0c63b8531f6e4ebf1ae15c7c191e3f4a2888",
+    "chain": "bnb",
+    "chainId": 56,
+    "name": "PancakeInfinityCLAggregator",
+    "description": "Uniswap v4 aggregator hook that routes swaps through a fixed set of PancakeSwap Infinity CL pools, blocking direct liquidity provision. For each swap, the hook executes the trade on the external PancakeSwap vault and collects a configurable hook fee (up to 50bps) on the output, minting ERC-6909 claims to an immutable fee recipient.",
+    "deployer": "0x0fD13E11E0204bb31b9896f1f5919d3964ac729C",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
