@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x6c5848cbcd45a6649c50d607e45a13c557bd2888",
+    "chain": "base",
+    "chainId": 8453,
+    "name": "ALTBCPoolAggregator",
+    "description": "Aggregator hook that routes all swaps through external ALTBCPool (Adaptive Liquidity Token Bonding Curve) AMM contracts, completely bypassing Uniswap v4 native liquidity. Blocks liquidity additions, enforces exact-input-only swaps, and applies a configurable hook fee (up to 500 bps) on the output before settling with the pool manager.",
+    "deployer": "0x0fD13E11E0204bb31b9896f1f5919d3964ac729C",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
