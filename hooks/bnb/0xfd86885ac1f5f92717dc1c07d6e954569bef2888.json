@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xfd86885ac1f5f92717dc1c07d6e954569bef2888",
+    "chain": "bnb",
+    "chainId": 56,
+    "name": "WooPPV2Aggregator",
+    "description": "Immutable, ownerless Uniswap v4 hook that routes exact-input swaps through WOOFi's WooPPV2 (sPMM) market-maker for a fixed set of ERC-20 token pairs on BNB Chain. Charges up to 5 bp author fee minted as ERC-6909 claims; blocks all liquidity additions and native currency.",
+    "deployer": "0x0fD13E11E0204bb31b9896f1f5919d3964ac729C",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
