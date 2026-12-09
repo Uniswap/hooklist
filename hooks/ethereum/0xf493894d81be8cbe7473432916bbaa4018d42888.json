@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xf493894d81be8cbe7473432916bbaa4018d42888",
+    "chain": "ethereum",
+    "chainId": 1,
+    "name": "CurveCryptoNGAggregator",
+    "description": "A Uniswap v4 aggregator hook that routes exact-input swaps through Curve CryptoSwap/TwocryptoNG/TricryptoNG pools, deducting an author fee (up to 5 bp minted as ERC-6909) and blocking direct liquidity provision.",
+    "deployer": "0x0fD13E11E0204bb31b9896f1f5919d3964ac729C",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
