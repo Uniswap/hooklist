@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xc01a31b2daae872df9049eb188aa3db887732888",
+    "chain": "bnb",
+    "chainId": 56,
+    "name": "PancakeV3Aggregator",
+    "description": "Uniswap v4 hook that routes all swaps through a fixed set of PancakeSwap V3 pools, using `beforeSwapReturnsDelta` to fully handle swap settlement. Charges an immutable author fee (\u22645 bps) to a fixed recipient address; no owner, no upgrade path, and no custom hookData required.",
+    "deployer": "0x0fD13E11E0204bb31b9896f1f5919d3964ac729C",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
