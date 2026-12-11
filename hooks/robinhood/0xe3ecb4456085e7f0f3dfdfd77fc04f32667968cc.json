@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xe3ecb4456085e7f0f3dfdfd77fc04f32667968cc",
+    "chain": "robinhood",
+    "chainId": 4663,
+    "name": "LaunchHook (puffoo v2.3)",
+    "description": "Singleton hook for puffoo launches with optional protections, paired with native ETH. Each pool's config is written once at launch: a fixed buy and sell fee (1% to 10%), an optional sniper fee that starts at 15% to 80% and decays linearly to the normal fee over 1 to 30 minutes, and an optional cap of 0.5% to 2% of supply per swap for up to 24 hours or permanently. Fees are taken in ETH through return deltas and sent to the Launcher. Burn mode burns the creator's part of sell fees in the coin.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
