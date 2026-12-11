@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x7e8372eeda9938b8f851abbf436af788e77ce888",
+    "chain": "ethereum",
+    "chainId": 1,
+    "name": "AggregatorVaultHook",
+    "description": "A Uniswap v4 hook that fills exact-input swaps by waking PropAMM makers to update prices and filling through the best maker if that beats the better of a Uniswap v3 or optional v4 baseline quote; otherwise falls back to whichever baseline venue quoted more. Exact-output swaps are not supported.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
