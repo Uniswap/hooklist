@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x02c618481f48159aa40c7d081b387056d0df20cc",
+    "chain": "arc",
+    "chainId": 5042,
+    "name": "GotonV4Hook",
+    "description": "Singleton Uniswap v4 hook for Goton launchpad pools, restricted to a registered factory for pool initialization. Charges per-pool buy/sell taxes in the quote currency as ERC-6909 claims during swaps, with an optional decaying anti-snipe tax (99%/25%/3%) in the first three seconds post-launch; taxes are flushed to each pool's fee splitter. Supports global swap pausing by the deployer or guardian (max 3 days, 3-day cooldown) and maintains a per-pool TWAP oracle.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": false,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "governance"
+  }
+}
