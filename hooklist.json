@@ -13476,6 +13476,41 @@
   },
   {
     "hook": {
+      "address": "0x0d9ddcc907658e3c61318d0f979f978e600aa880",
+      "chain": "base",
+      "chainId": 8453,
+      "name": "LaunchHook",
+      "description": "A factory-gated launchpad hook that blocks unauthorized pool initialization and liquidity additions during an opening window. In beforeSwap, it overrides the LP fee with a linearly decaying value \u2014 starting high (anti-sniper) and falling to the pool's chosen fee (1% or 3%) over a fixed time window \u2014 via the lpFeeOverride return value. No return deltas, no hookData required.",
+      "deployer": "0x00FD29B7D6dbf13afb879AfBb239dB1D48Ce746F",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": false,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": false,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": true,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0x0da796c2356080cb0e5172e3d3abd33137fa60cc",
       "chain": "base",
       "chainId": 8453,
@@ -68174,6 +68209,41 @@
       "upgradeable": false,
       "requiresCustomSwapData": false,
       "vanillaSwap": true,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
+      "address": "0x1a5c55752db5a33bd8d90a90a782c56d76bd2aec",
+      "chain": "ethereum",
+      "chainId": 1,
+      "name": "QuanthereumHook",
+      "description": "Hook of one Uniswap v4 pool, native ETH / QTH, LP fee 0. A fixed 3% tax on every swap via return deltas, half in ETH and half in QTH: 1% to the team in ETH, 1% added to the pool's locked liquidity (max 1% of active liquidity per 5 min), 1% reflected to QTH holders. Exact-in and exact-out; partial fills revert. The hook owns all liquidity: initialize, outside add/remove liquidity and donate revert. No owner, admin, pause or upgrade.",
+      "deployer": "0x6BeB02136aB1a82c2878Aa5a770ff78563993787",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": true,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": true,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
       "swapAccess": "none"
     }
   },
