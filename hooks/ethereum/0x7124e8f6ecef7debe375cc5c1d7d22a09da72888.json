@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x7124e8f6ecef7debe375cc5c1d7d22a09da72888",
+    "chain": "ethereum",
+    "chainId": 1,
+    "name": "AeroSlipstreamAggregator",
+    "description": "Aggregator hook that routes all Uniswap v4 swaps to a fixed set of Aero Slipstream (Uniswap V3-compatible) concentrated liquidity pools fixed at deployment. No liquidity is held in the v4 pool; all execution occurs on the external Slipstream pools. An immutable author fee (\u22645 bp) is deducted from swap output and credited as ERC-6909 claims to a fixed recipient. hookData is unused.",
+    "deployer": "0x0fD13E11E0204bb31b9896f1f5919d3964ac729C",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
