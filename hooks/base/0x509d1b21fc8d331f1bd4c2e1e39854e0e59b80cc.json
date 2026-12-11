@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x509d1b21fc8d331f1bd4c2e1e39854e0e59b80cc",
+    "chain": "base",
+    "chainId": 8453,
+    "name": "MoonpotHook",
+    "description": "A floor-price enforcement hook for an MPOT/USDC pool. Token sales (exact input only) fill pool liquidity down to a computed floor price (derived from reserve/supply ratio); any remainder is sold directly to the token's reserve at the floor via beforeSwap delta returns. Buys pass through the pool normally with a configurable company fee taken via afterSwap delta returns.",
+    "deployer": "0xb2AC08BD330587BaEdca180e791426B901a937A9",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": false,
+    "afterInitialize": false,
+    "beforeAddLiquidity": false,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
