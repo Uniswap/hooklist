@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x02c618481f48159aa40c7d081b387056d0df20cc",
+    "chain": "arc",
+    "chainId": 5042,
+    "name": "GotonV4Hook",
+    "description": "Singleton hook for Goton launchpad pools. Only the registered factory can register and initialize pools. Each pool has a fixed buy and sell tax in the quote currency (capped at 10% by the factory), raised to an optional anti-snipe tax of 99%, 25% and 3% in the first three seconds after launch. Taxes are booked as ERC-6909 claims and later paid to the token's fee splitter. The deployer or a guardian can pause swaps for at most 3 days, with a 3-day cooldown. The hook also keeps a TWAP oracle.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": false,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "governance"
+  }
+}
