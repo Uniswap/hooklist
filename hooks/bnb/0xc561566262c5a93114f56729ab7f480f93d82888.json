@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xc561566262c5a93114f56729ab7f480f93d82888",
+    "chain": "bnb",
+    "chainId": 56,
+    "name": "PancakeV3FeeAggregator",
+    "description": "Aggregator hook that routes Uniswap v4 swaps through a fixed set of external PancakeSwap V3 pools established at deployment. Charges an immutable author fee (up to 5 bp) on swap output, credited as ERC-6909 claims to a fixed recipient. Liquidity provision into the v4 pool is disabled; native currency is not supported.",
+    "deployer": "0x0fD13E11E0204bb31b9896f1f5919d3964ac729C",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
