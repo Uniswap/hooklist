@@ -7421,6 +7421,41 @@
   },
   {
     "hook": {
+      "address": "0x02c618481f48159aa40c7d081b387056d0df20cc",
+      "chain": "arc",
+      "chainId": 5042,
+      "name": "GotonV4Hook",
+      "description": "Singleton Uniswap v4 hook for Goton launchpad pools, restricted to a registered factory for pool initialization. Charges per-pool buy/sell taxes in the quote currency as ERC-6909 claims during swaps, with an optional decaying anti-snipe tax (99%/25%/3%) in the first three seconds post-launch; taxes are flushed to each pool's fee splitter. Supports global swap pausing by the deployer or guardian (max 3 days, 3-day cooldown) and maintains a per-pool TWAP oracle.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": false,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "governance"
+    }
+  },
+  {
+    "hook": {
       "address": "0x03d482cb3ff339c2d29736818d0f72c66dd6a040",
       "chain": "arc",
       "chainId": 5042,
@@ -37239,6 +37274,41 @@
   },
   {
     "hook": {
+      "address": "0x9ab821df794d93f985bba88691684ec4234b65cf",
+      "chain": "base",
+      "chainId": 8453,
+      "name": "KalosLaunchHook",
+      "description": "Launchpad hook for Kalos Launch pools. Only launch factories allowed by the owner can create pools, and each coin's supply is added as one locked position. Each pool has a fee set at launch (1% to 10%) on buys and sells, taken in the pair token; a lone recipient can only lower it. An optional buy fee of up to 99% decays to the pool fee within 30 minutes of launch. Sells cannot take the price below the opening price. After a price threshold, part of the fee becomes the pool's dynamic LP fee.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": false,
+      "afterAddLiquidity": true,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": true,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": true,
+      "afterRemoveLiquidityReturnsDelta": true
+    },
+    "properties": {
+      "dynamicFee": true,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0x9aba9b393ab17c0a2cfcdf168a03b30a44a3e0cc",
       "chain": "base",
       "chainId": 8453,
@@ -43451,6 +43521,41 @@
       "beforeRemoveLiquidity": false,
       "afterRemoveLiquidity": false,
       "beforeSwap": false,
+      "afterSwap": false,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": false,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": true,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
+      "address": "0xbea11b032bfb6d7e20b9fd975c0211ad81a03a80",
+      "chain": "base",
+      "chainId": 8453,
+      "name": "UmiaHookV2",
+      "description": "Singleton hook for Umia spot pools. beforeSwap only records a TWAP oracle observation (per-block and hourly rings) and returns no delta or fee override, so swaps run as standard v4 swaps. Only a factory-deployed LBP or the hub's migrator can register a pool, and only its registered launcher can initialize it. Liquidity can be added only by two per-pool operators: the anchor vault (full range only) and the active liquidity manager. Removals are not restricted.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": true,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": true,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
       "afterSwap": false,
       "beforeDonate": false,
       "afterDonate": false,
@@ -59635,6 +59740,41 @@
       "requiresCustomSwapData": true,
       "vanillaSwap": false,
       "swapAccess": "other"
+    }
+  },
+  {
+    "hook": {
+      "address": "0x9ab821df794d93f985bba88691684ec4234b65cf",
+      "chain": "bnb",
+      "chainId": 56,
+      "name": "KalosLaunchHook",
+      "description": "Launchpad hook for Kalos Launch pools. Only launch factories allowed by the owner can create pools, and each coin's supply is added as one locked position. Each pool has a fee set at launch (1% to 10%) on buys and sells, taken in the pair token; a lone recipient can only lower it. An optional buy fee of up to 99% decays to the pool fee within 30 minutes of launch. Sells cannot take the price below the opening price. After a price threshold, part of the fee becomes the pool's dynamic LP fee.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": false,
+      "afterAddLiquidity": true,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": true,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": true,
+      "afterRemoveLiquidityReturnsDelta": true
+    },
+    "properties": {
+      "dynamicFee": true,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
     }
   },
   {
@@ -141224,6 +141364,41 @@
   },
   {
     "hook": {
+      "address": "0x9ab821df794d93f985bba88691684ec4234b65cf",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "KalosLaunchHook",
+      "description": "Launchpad hook for Kalos Launch pools. Only launch factories allowed by the owner can create pools, and each coin's supply is added as one locked position. Each pool has a fee set at launch (1% to 10%) on buys and sells, taken in the pair token; a lone recipient can only lower it. An optional buy fee of up to 99% decays to the pool fee within 30 minutes of launch. Sells cannot take the price below the opening price. After a price threshold, part of the fee becomes the pool's dynamic LP fee.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": false,
+      "afterAddLiquidity": true,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": true,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": true,
+      "afterRemoveLiquidityReturnsDelta": true
+    },
+    "properties": {
+      "dynamicFee": true,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0x9ac12392c03202b29ec31a43524ec9d207ee00cc",
       "chain": "robinhood",
       "chainId": 4663,
@@ -143810,6 +143985,41 @@
       "requiresCustomSwapData": false,
       "vanillaSwap": false,
       "swapAccess": "temporal"
+    }
+  },
+  {
+    "hook": {
+      "address": "0xa756689838d9cb4f3131ce33a5802dca5be6e8cc",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "LaunchHook (puffoo v2.2)",
+      "description": "Singleton hook for puffoo classic launches paired with native ETH. Each pool has a fixed buy fee and sell fee (1% to 10% each), written once at launch and never changeable. The fee is taken in ETH on every swap through return deltas and sent to the Launcher, which splits it between the platform and the creator. In burn mode the creator's part of sell fees is taken in the coin and burned. Exact-in and exact-out swaps are supported. Only the Launcher can create pools and add liquidity.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
     }
   },
   {
@@ -147169,6 +147379,41 @@
       "upgradeable": false,
       "requiresCustomSwapData": false,
       "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
+      "address": "0xbea11b032bfb6d7e20b9fd975c0211ad81a03a80",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "UmiaHookV2",
+      "description": "Singleton hook for Umia spot pools. beforeSwap only records a TWAP oracle observation (per-block and hourly rings) and returns no delta or fee override, so swaps run as standard v4 swaps. Only a factory-deployed LBP or the hub's migrator can register a pool, and only its registered launcher can initialize it. Liquidity can be added only by two per-pool operators: the anchor vault (full range only) and the active liquidity manager. Removals are not restricted.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": true,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": true,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": false,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": false,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": true,
       "swapAccess": "none"
     }
   },
@@ -153466,6 +153711,41 @@
     },
     "properties": {
       "dynamicFee": true,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": false,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
+      "address": "0xe3ecb4456085e7f0f3dfdfd77fc04f32667968cc",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "LaunchHook (puffoo v2.3)",
+      "description": "Singleton hook for puffoo launches with optional protections, paired with native ETH. Each pool's config is written once at launch: a fixed buy and sell fee (1% to 10%), an optional sniper fee that starts at 15% to 80% and decays linearly to the normal fee over 1 to 30 minutes, and an optional cap of 0.5% to 2% of supply per swap for up to 24 hours or permanently. Fees are taken in ETH through return deltas and sent to the Launcher. Burn mode burns the creator's part of sell fees in the coin.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": false,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": false,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": true,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": true,
+      "afterSwapReturnsDelta": true,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
       "upgradeable": false,
       "requiresCustomSwapData": false,
       "vanillaSwap": false,

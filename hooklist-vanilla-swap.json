@@ -4411,6 +4411,41 @@
   },
   {
     "hook": {
+      "address": "0xbea11b032bfb6d7e20b9fd975c0211ad81a03a80",
+      "chain": "base",
+      "chainId": 8453,
+      "name": "UmiaHookV2",
+      "description": "Singleton hook for Umia spot pools. beforeSwap only records a TWAP oracle observation (per-block and hourly rings) and returns no delta or fee override, so swaps run as standard v4 swaps. Only a factory-deployed LBP or the hub's migrator can register a pool, and only its registered launcher can initialize it. Liquidity can be added only by two per-pool operators: the anchor vault (full range only) and the active liquidity manager. Removals are not restricted.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": true,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": true,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
+      "afterSwap": false,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": false,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": true,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
       "address": "0xc084969baec7910f8df71bdcd90d9c37d3919000",
       "chain": "base",
       "chainId": 8453,
@@ -23748,6 +23783,41 @@
       "beforeRemoveLiquidity": false,
       "afterRemoveLiquidity": false,
       "beforeSwap": false,
+      "afterSwap": false,
+      "beforeDonate": false,
+      "afterDonate": false,
+      "beforeSwapReturnsDelta": false,
+      "afterSwapReturnsDelta": false,
+      "afterAddLiquidityReturnsDelta": false,
+      "afterRemoveLiquidityReturnsDelta": false
+    },
+    "properties": {
+      "dynamicFee": false,
+      "upgradeable": false,
+      "requiresCustomSwapData": false,
+      "vanillaSwap": true,
+      "swapAccess": "none"
+    }
+  },
+  {
+    "hook": {
+      "address": "0xbea11b032bfb6d7e20b9fd975c0211ad81a03a80",
+      "chain": "robinhood",
+      "chainId": 4663,
+      "name": "UmiaHookV2",
+      "description": "Singleton hook for Umia spot pools. beforeSwap only records a TWAP oracle observation (per-block and hourly rings) and returns no delta or fee override, so swaps run as standard v4 swaps. Only a factory-deployed LBP or the hub's migrator can register a pool, and only its registered launcher can initialize it. Liquidity can be added only by two per-pool operators: the anchor vault (full range only) and the active liquidity manager. Removals are not restricted.",
+      "deployer": "",
+      "verifiedSource": true,
+      "auditUrl": ""
+    },
+    "flags": {
+      "beforeInitialize": true,
+      "afterInitialize": true,
+      "beforeAddLiquidity": true,
+      "afterAddLiquidity": false,
+      "beforeRemoveLiquidity": true,
+      "afterRemoveLiquidity": false,
+      "beforeSwap": true,
       "afterSwap": false,
       "beforeDonate": false,
       "afterDonate": false,
