@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x1acad4762dc86af4dcb7c02673ba61ab4e7a78cc",
+    "chain": "robinhood",
+    "chainId": 4663,
+    "name": "MoonaHook",
+    "description": "A Uniswap v4 hook for MOONA post-graduation launch pools that gates pool initialization to a designated graduator, enforces time-based buy restrictions for the first 5 seconds after pool creation, charges a custom ETH trading fee (base + creator tax) on all swaps via hook deltas, and restricts liquidity additions to a designated locker contract.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": true,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "temporal"
+  }
+}
