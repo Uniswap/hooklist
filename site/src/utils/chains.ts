@@ -12,6 +12,12 @@ export const CHAINS: Record<string, ChainInfo> = {
     color: "#28a0f0",
     explorerBaseUrl: "https://arbiscan.io",
   },
+  arc: {
+    chainId: 5042,
+    displayName: "Arc",
+    color: "#1f3a5f",
+    explorerBaseUrl: "https://explorer.arc.io",
+  },
   avalanche: {
     chainId: 43114,
     displayName: "Avalanche",
@@ -60,6 +66,24 @@ export const CHAINS: Record<string, ChainInfo> = {
     color: "#7c3aed",
     explorerBaseUrl: "https://explorer.inkonchain.com",
   },
+  linea: {
+    chainId: 59144,
+    displayName: "Linea",
+    color: "#61dfff",
+    explorerBaseUrl: "https://lineascan.build",
+  },
+  megaeth: {
+    chainId: 4326,
+    displayName: "MegaETH",
+    color: "#19191a",
+    explorerBaseUrl: "https://megaeth.blockscout.com",
+  },
+  monad: {
+    chainId: 143,
+    displayName: "Monad",
+    color: "#836ef9",
+    explorerBaseUrl: "https://monadvision.com",
+  },
   optimism: {
     chainId: 10,
     displayName: "Optimism",
@@ -84,6 +108,12 @@ export const CHAINS: Record<string, ChainInfo> = {
     color: "#1a1a2e",
     explorerBaseUrl: "https://soneium.blockscout.com",
   },
+  tempo: {
+    chainId: 4217,
+    displayName: "Tempo",
+    color: "#4b5563",
+    explorerBaseUrl: "https://explore.tempo.xyz",
+  },
   unichain: {
     chainId: 130,
     displayName: "Unichain",
@@ -95,6 +125,18 @@ export const CHAINS: Record<string, ChainInfo> = {
     displayName: "World Chain",
     color: "#000000",
     explorerBaseUrl: "https://worldscan.org",
+  },
+  xlayer: {
+    chainId: 196,
+    displayName: "X Layer",
+    color: "#2b2b2b",
+    explorerBaseUrl: "https://web3.okx.com/explorer/x-layer",
+  },
+  zksync: {
+    chainId: 324,
+    displayName: "ZKsync",
+    color: "#1e69ff",
+    explorerBaseUrl: "https://explorer.zksync.io",
   },
   zora: {
     chainId: 7777777,
