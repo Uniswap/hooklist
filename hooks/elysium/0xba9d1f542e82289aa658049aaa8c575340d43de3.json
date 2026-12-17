@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xba9d1f542e82289aa658049aaa8c575340d43de3",
+    "chain": "elysium",
+    "chainId": 99901,
+    "name": "nest AVR",
+    "description": "Dynamic fee hook for Nest's USDC/WHYPE pool on Elysium (tick spacing 10). Sets the LP fee on every swap from the pool's own price history to estimate and capture arbitrage value for LPs, and charges a configurable levy when fees are collected. Upgradeable UUPS proxy governed by an AccessManager that can pause swaps. A second pricing mode that reads a native reference price is in the code but not active in this implementation.",
+    "deployer": "0xfd931508b326fae6866ac3dc5e288b6387decb06",
+    "verifiedSource": false,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": true,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": true,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": true,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": true,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": false,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": true,
+    "afterRemoveLiquidityReturnsDelta": true
+  },
+  "properties": {
+    "dynamicFee": true,
+    "upgradeable": true,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "governance"
+  }
+}
