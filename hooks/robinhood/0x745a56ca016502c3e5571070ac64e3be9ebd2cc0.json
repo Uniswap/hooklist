@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x745a56ca016502c3e5571070ac64e3be9ebd2cc0",
+    "chain": "robinhood",
+    "chainId": 4663,
+    "name": "BellHookV3",
+    "description": "Single-pool hook that dynamically sets LP fees and enforces per-asset flow caps through a market-session-aware policy oracle; swaps are blocked during active auction periods and outside trading sessions, and remove-liquidity bypasses the hook entirely.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": true,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": false,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": true,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "temporal"
+  }
+}
