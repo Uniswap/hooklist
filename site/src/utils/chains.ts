@@ -42,6 +42,12 @@ export const CHAINS: Record<string, ChainInfo> = {
     color: "#35d07f",
     explorerBaseUrl: "https://celoscan.io",
   },
+  elysium: {
+    chainId: 99901,
+    displayName: "Elysium",
+    color: "#3fd1a8",
+    explorerBaseUrl: "https://elysium.kinetiq.xyz/explorer",
+  },
   ethereum: {
     chainId: 1,
     displayName: "Ethereum",
