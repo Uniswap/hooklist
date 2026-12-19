@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xdbb6eae350374ab9c6b5fc65f00b8f3532cd60cc",
+    "chain": "ink",
+    "chainId": 57073,
+    "name": "Krakt Launchpad",
+    "description": "Krakt creates Uniswap v4 markets for tokens launched on Ink. The hook restricts pool initialization to the registered launch adapter, applies platform and creator fees in the quote asset on buys and sells, and records them in the Krakt fee vault. The pools use a zero LP fee.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": false,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
