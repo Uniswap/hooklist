@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xf08c33803d7718b5a578f8ac4383aed9e348e880",
+    "chain": "robinhood",
+    "chainId": 4663,
+    "name": "RandomBellHook (Sorry Were Closed)",
+    "description": "Time-gated hook that restricts swaps to randomized 60-minute sessions scheduled 12\u201324 hours ahead via a two-step block-hash commit-reveal. Applies dynamic LP fees: 80% decaying to 1% over two minutes, a size surcharge for large buys in the first five minutes, and a random 3-minute 0% happy-hour per session. The designated buyback contract swaps fee-free; liquidity additions are permanently sealable by the launcher.",
+    "deployer": "0x79957A29AA8e91A01C6A958107F5D5C9417fd41a",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": false,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": true,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "temporal"
+  }
+}
