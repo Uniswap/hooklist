@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x1e85ccafd4a372e6775ed7e8f6b2a1fb371568cc",
+    "chain": "xlayer",
+    "chainId": 196,
+    "name": "OKPAD QuantumHook",
+    "description": "A factory-controlled bonding curve hook for token launches on the OKPAD launchpad. Uses beforeSwap and afterSwap deltas to handle fees and pricing; restricts liquidity additions to the factory and gates swaps via a factory-set live boolean.",
+    "deployer": "0x2a9F3F17b4CaB9c9d32ca9347924c059444e2c06",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": true,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "governance"
+  }
+}
