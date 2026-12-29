@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xb7aeddff1a58777a211b944e80ae05e0c395e0cc",
+    "chain": "robinhood",
+    "chainId": 4663,
+    "name": "FCFSV4HookV3",
+    "description": "Uniswap v4 launchpad fee hook that charges a fixed 1\u20135% ETH trading fee per registered pool, forwarding 0.5% to a protocol fee recipient and distributing the remainder to FCFSTokenV3 token holders via distributeRewards. Pool initialization is gated to the launchpad contract only.",
+    "deployer": "0xf441e9a95c9AFf4fd1949B1aa82dfCB55d5C7b82",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": false,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": true,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": true,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}
