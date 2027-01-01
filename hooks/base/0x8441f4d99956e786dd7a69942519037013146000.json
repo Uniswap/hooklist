@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x8441f4d99956e786dd7a69942519037013146000",
+    "chain": "base",
+    "chainId": 8453,
+    "name": "Access0x1 Hook",
+    "description": "Opens a pool at its price list's price, or lets a launcher named in that list open a token's pool at its auction's closing price. Nothing runs in a trade: one permission, beforeInitialize, and no fee of its own. Each pool it opens has one shared range: anyone may join, leave at any time without a price, and once a day move it nearer the price. A tenth of the fees the treasury's shares earn goes to the others. No owner, no upgrade.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": false,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": false,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": false,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": true,
+    "swapAccess": "none"
+  }
+}
