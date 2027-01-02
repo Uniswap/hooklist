@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x8bf2a8ce771e8417026c41e1be9113cf0fafa000",
+    "chain": "ethereum",
+    "chainId": 1,
+    "name": "LedgerNote Hook",
+    "description": "A Uniswap v4 hook implementing `beforeInitialize` only, which increments a counter, records each pool's initial sqrtPriceX96, and emits a `PoolNoted` event. No swap, liquidity, or donate callbacks are enabled.",
+    "deployer": "0xECB788C442F320675D80E355De044c6E971f9bFc",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": false,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": false,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": false,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": true,
+    "swapAccess": "none"
+  }
+}
