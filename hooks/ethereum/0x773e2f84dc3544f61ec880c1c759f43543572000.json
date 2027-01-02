@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x773e2f84dc3544f61ec880c1c759f43543572000",
+    "chain": "ethereum",
+    "chainId": 1,
+    "name": "LedgerNote Hook",
+    "description": "A minimal bookkeeping hook that triggers only on pool initialization: increments a noteCount counter, records the initial sqrtPriceX96 per pool keyed by poolId, and emits a PoolNoted event. The contract also exposes a PROVENANCE constant containing a GitHub access-token URL template hardcoded in on-chain bytecode.",
+    "deployer": "0xECB788C442F320675D80E355De044c6E971f9bFc",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": false,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": false,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": false,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": true,
+    "swapAccess": "none"
+  }
+}
