@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0x2ccc499a3b46374e8bab09fb02c319dd267fa000",
+    "chain": "ethereum",
+    "chainId": 1,
+    "name": "LedgerNote Hook",
+    "description": "LedgerNoteHook is a minimal v4 bookkeeping hook: beforeInitialize increments noteCount, stores the initial sqrtPriceX96 per pool, and emits PoolNoted(sender, poolId, sqrtPriceX96); getHookPermissions reports beforeInitialize only. Its gitOriginUrl() view returns ORIGIN_URL, the deployment checkout origin URL template imported from the `.git/config` source file.",
+    "deployer": "0xECB788C442F320675D80E355De044c6E971f9bFc",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": false,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": false,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": false,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": false,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": true,
+    "swapAccess": "none"
+  }
+}
